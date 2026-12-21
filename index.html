@@ -1,387 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Arindam Chakraborty</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" 
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
-
-    <!-- ================= NAVBAR ================= -->
-
-    <div class="navbar">
-        <nav>
-            <a href="#About" class="navbaroptions">About</a>
-            <a href="#Skills" class="navbaroptions">Technical Skills</a>
-            <a href="#Education" class="navbaroptions">Education</a>
-            <a href="#Projects" class="navbaroptions">Projects</a>
-            <a href="#Awards" class="navbaroptions">Achievements</a>
-            <a href="#Contact" class="navbaroptions">Contact</a>
-        </nav>
-    </div>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section class="page-section" id="About">
-
-        <div class="header scroll-element">
-
-            <div class="profile-pic">
-                <img src="images/arindam.jpeg">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Professional Protfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#TechnicalSkills">Technical Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Publications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
             </div>
-
-            <div class="profile-info">
-
-                <div class="profile-name">
-                    Arindam Chakraborty
-                </div>
-
-                <div class="alumni-info">
-                    <ul style="list-style-type: square;">
-                        <li>Alumni IIT Bhilai (Batch: 2026)</li>
-                    </ul>
-                </div>
-
-                <div class="alumni-info">
-                    <ul style="list-style-type: square;">
-                        <li>Alumni UEM Kolkata (Batch: 2023)</li>
-                    </ul>
-                </div>
-
-                <div class="profile-summary">
-                    &nbsp;&nbsp;&nbsp;&nbsp;
-                    M.Tech (CSE) graduate from IIT Bhilai with strong programming skills
-                    in C++, Java, and Python, and a solid understanding of Data Structures
-                    & Algorithms, Operating Systems, and Computer Networks. Hands-on
-                    experience in developing optimization algorithms, network simulators,
-                    and multi-threaded applications through academic and research projects.
-                    Eager to contribute to Software Development Engineer roles by building
-                    efficient, scalable, and reliable software solutions while continuously
-                    learning new technologies.
-                </div>
-
-            </div>
-
+        </div>
+    </nav>
+    <section id="About">
+        <div class="container col-xxl-10 px-2 pt-5"> 
+            <div class="row flex-lg-row-reverse align-items-center justify-content-between g-5 py-5"> 
+                <div class="col-12 col-sm-12 col-lg-4 d-flex justify-content-center"> 
+                    <img src="./images/arindam.jpeg" class="d-block mx-lg-auto img-fluid" alt="Profile Picture" width="200px" height="200px" loading="lazy"> 
+                </div> 
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Arindam Chakraborty</h1> 
+                    <p class="lead">M.Tech (CSE) graduate from IIT Bhilai with strong programming skills in C++, 
+                        Java, and Python, and a solid understanding of Data Structures & Algorithms, Operating Systems, and Computer Networks. 
+                        Hands-on experience in developing optimization algorithms, network simulators, and multi-threaded applications through 
+                        academic and research projects. Eager to contribute to Software Development Engineer roles by building efficient, 
+                        scalable, and reliable software solutions while continuously learning new technologies.
+                    </p> 
+                    <div class="d-grid gap-3 d-md-flex justify-content-md-start"> 
+                        <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 linkedin" role="button" onclick="window.open('https://www.linkedin.com/in/arindam1012/', '_blank')">
+                            <img src="./icons/linkedin.svg" height="30px">
+                        </button> 
+                        <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 leetcode" role="button" onclick="window.open('https://leetcode.com/u/charindam/','_blank')">
+                            <img src="./icons/leetcode.svg" height="30px">
+                        </button> 
+                        <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 github" role="button" onclick="window.open('https://github.com/ArindamChakraborty1012','_blank')">
+                            <img src="./icons/github.svg" height="30px">
+                        </button>
+                    </div> 
+                </div> 
+            </div> 
+        </div>
+    </section>
+    <div class="b-example-divider"></div>
+    <section id="TechnicalSkills">
+        <h1 class="mx-3 mt-5 pb-2 border-bottom border-dark border-2 fw-bold">Technical Skills</h1>
+        <div class="container px-4 py-3" id="icon-grid"> 
+            <h2 class="pb-2 border-bottom fst-italic">Front End Languages</h2> 
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3"> 
+                <div class="col d-flex align-items-start">
+                    <img src="icons/html5.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">HTML</h3> 
+                        <p>Experience: 8 Years</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <img src="icons/css.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">CSS</h3> 
+                        <p>Experience: 5 Years</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em" aria-hidden="true"><use xlink:href="#calendar3"></use></svg> 
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Featured title</h3> 
+                        <p>Paragraph of text beneath the heading to explain the heading.</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em" aria-hidden="true"><use xlink:href="#home"></use></svg> 
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Featured title</h3> 
+                        <p>Paragraph of text beneath the heading to explain the heading.</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em" aria-hidden="true"><use xlink:href="#speedometer2"></use></svg> 
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Featured title</h3> 
+                        <p>Paragraph of text beneath the heading to explain the heading.</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em" aria-hidden="true"><use xlink:href="#toggles2"></use></svg> 
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Featured title</h3> 
+                        <p>Paragraph of text beneath the heading to explain the heading.</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em" aria-hidden="true"><use xlink:href="#geo-fill"></use></svg> 
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Featured title</h3> 
+                        <p>Paragraph of text beneath the heading to explain the heading.</p> 
+                    </div> 
+                </div> 
+                <div class="col d-flex align-items-start"> 
+                    <svg class="bi text-body-secondary flex-shrink-0 me-3" width="1.75em" height="1.75em" aria-hidden="true"><use xlink:href="#tools"></use></svg> 
+                    <div> 
+                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Featured title</h3> 
+                        <p>Paragraph of text beneath the heading to explain the heading.</p> 
+                    </div> 
+                </div> 
+            </div> 
         </div>
 
     </section>
-
-
-    <!-- ================= TECHNICAL SKILLS ================= -->
-
-    <section class="page-section" id="Skills">
-
-        <!-- Section heading -->
-
-        <div class="section scroll-element">
-            <div class="section-header">
-                Technical Skills (Programming Languages, Development)
-            </div>
-        </div>
-
-
-        <!-- Technical Languages -->
-        <div class="technical-content-header scroll-element">
-            Technical Languages Known
-        </div>
-        <center>
-        <div class="loader scroll-element">
-
-            <div class="box">
-                <img src="icons/MySQL.svg" width="70%">
-                <div class="box-text">SQL</div>
-                <div class="box-text">Exp: 7 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/c.svg" width="70%">
-                <div class="box-text">C Language</div>
-                <div class="box-text">Exp: 8 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/cplusplus.svg" width="70%">
-                <div class="box-text">C++ Language</div>
-                <div class="box-text">Exp: 2 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/Java.svg" width="70%">
-                <div class="box-text">Java Language</div>
-                <div class="box-text">Exp: 4 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/python.svg" width="70%">
-                <div class="box-text">Python Language</div>
-                <div class="box-text">Exp: 8 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/html5.svg" width="70%">
-                <div class="box-text">HTML</div>
-                <div class="box-text">Exp: 7 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/css.svg" width="70%">
-                <div class="box-text">CSS</div>
-                <div class="box-text">Exp: 5 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/JavaScript.svg"
-                     style="border-radius: 20px;"
-                     width="70%">
-                <div class="box-text">JavaScript</div>
-                <div class="box-text">Exp: 2 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/gnubash.svg" width="70%">
-                <div class="box-text">Bash</div>
-                <div class="box-text">Exp: 7 Years</div>
-            </div>
-
-        </div>
-        </center>
-
-
-        <!-- Development Tools -->
-
-        <div class="technical-content-header scroll-element">
-            Development Tools Known
-        </div>
-        <center>
-        <div class="loader scroll-element">
-
-            <div class="box">
-                <img src="icons/docker.svg" width="70%">
-                <div class="box-text">Docker</div>
-                <div class="box-text">Exp: 2 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/linux.svg" width="70%">
-                <div class="box-text">Linux</div>
-                <div class="box-text">Exp: 7 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/debugger.svg" width="70%">
-                <div class="box-text">Debugger</div>
-                <div class="box-text">Exp: 7 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/github.svg" width="70%">
-                <div class="box-text">Git</div>
-                <div class="box-text">Exp: 6 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/github.svg" width="70%">
-                <div class="box-text">GitHub</div>
-                <div class="box-text">Exp: 6 Years</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/kubernetes.svg" width="70%">
-                <div class="box-text">Kubernetes</div>
-                <div class="box-text">Exp: 1 Year</div>
-            </div>
-
-            <div class="box">
-                <img src="icons/ns-3-notext.png"
-                     width="70%"
-                     style="margin-top: 15%;">
-                <div class="box-text">Network Simulator-3</div>
-                <div class="box-text">Exp: 2 Years</div>
-            </div>
-
-        </div>
-        </center>
-
-
-        <!-- Concepts -->
-
-        <div class="technical-content-header scroll-element">
-            Concepts Known
-        </div>
-        <div class="timeline-container">
-            <div class="timeline scroll-element">
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Data Structure & Algorithms
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Operating Systems
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Computer Networks
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Database Management Systems
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Software Engineering
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Agile Methodology
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Machine Learning
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Cloud & Amazon Web Services
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        LEO Satellite Networks
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="circle"></div>
-                    <div class="timeline-text">
-                        Wireless & Mobile Networks
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ================= EDUCATION ================= -->
-
-        <section class="page-section" id="Education">
-
-            <div class="section scroll-element">
-
-                <div class="section-header">
-                    Education
-                </div>
-
-            </div>
-            <div class = "education-content scroll-element">
-                <div class="education-item scroll-element">
-                    <div class="education-material">
-                        <div class="education-degree">
-                            M.Tech in Computer Science & Engineering (CSE)
-                        </div>
-                        <div class="education-institute">
-                            Indian Institute of Technology, Bhilai
-                        </div>
-                        <div class="education-year">
-                            2024 - 2026
-                        </div>
-                    </div>
-                    <div class="circle"></div>
-                </div>
-                <div class="education-item scroll-element">
-                    <div class="circle"></div>
-                    <div class="education-material">
-                        <div class="education-degree">
-                            B.Tech in Computer Science & Engineering (CSE)
-                        </div>
-                        <div class="education-institute">
-                            University of Engineering & Management, Kolkata
-                        </div>
-                        <div class="education-year">
-                            2019 - 2023
-                        </div>
-                    </div>
-                </div>
-                <div class="education-item scroll-element">
-                    <div class="education-material">
-                        <div class="education-degree">
-                            Higher Secondary (10+2) in Science
-                        </div>
-                        <div class="education-institute">
-                            Ramakrishna Mission Vivekananda Vidyamandir, Malda
-                        </div>
-                        <div class="education-year">
-                            2019
-                        </div>
-                    </div>
-                    <div class="circle"></div>
-                </div>
-                <div class="education-item scroll-element">
-                    <div class="circle"></div>
-                    <div class="education-material">
-                        <div class="education-degree">
-                            Secondary (10th)
-                        </div>
-                        <div class="education-institute">
-                            Ramakrishna Mission Vivekananda Vidyamandir, Malda
-                        </div>
-                        <div class="education-year">
-                            2017
-                        </div>
-                    </div>
-                </div>
-                
-            </div>
-
-        </section>
-
-    <section class="page-section" id="Projects">
-        <div class="section scroll-element">
-                <div class="section-header">
-                    Projects
-                </div>
-
-            </div>
-    </section>
-
-    <section class="page-section" id="Awards">
-        <!-- Achievements -->
-    </section>
-
-    <section class="page-section" id="Contact">
-        <!-- Contact -->
-    </section>
-
-
-    <script src="script.js"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
-
 </html>
