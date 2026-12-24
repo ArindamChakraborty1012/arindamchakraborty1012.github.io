@@ -5,6 +5,10 @@ body{
 
 .navbar{
     font-size: larger;
+    z-index: 1000;
+    background-color: rgb(240, 170, 39);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(3, 2, 2, 0.25);
 }
 
 .img-fluid{
@@ -57,4 +61,26 @@ body{
 
 #TechnicalSkills h2{
     border-bottom-color: rgb(73, 71, 71) !important;
+}
+
+.custom-pills .nav-link {
+    color: black;
+    background-color: transparent;
+    font-weight: 500;
+}
+
+.custom-pills .nav-link:hover {
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 166, 0);
+    box-shadow: 0 4px 12px rgba(3, 2, 2, 0.25);
+}
+
+.custom-pills .nav-link.active {
+    color: rgb(0, 0, 0);
+    background-color: rgb(255, 166, 0);
+    box-shadow: 0 4px 12px rgba(3, 2, 2, 0.25);
+}
+
+.custom-pills .nav-link.disabled {
+    color: gray;
 }

@@ -9,16 +9,16 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg">
+    <nav class="navbar navbar-expand-lg fixed-top mx-2 my-1">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">Professional Protfolio</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
-                <ul class="navbar-nav">
+                <ul class="nav nav-pills custom-pills gap-3">
                     <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="#About">About</a>
+                        <a class="nav-link" aria-current="page" href="#About">About</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#TechnicalSkills">Technical Skills</a>
@@ -36,234 +36,236 @@
             </div>
         </div>
     </nav>
-    <section id="About">
-        <div class="container col-xxl-10 px-2 pt-5"> 
-            <div class="row flex-lg-row-reverse align-items-center justify-content-between g-5 py-5"> 
-                <div class="col-12 col-sm-12 col-lg-4 d-flex justify-content-center"> 
-                    <img src="./images/arindam.jpeg" class="d-block mx-lg-auto img-fluid" alt="Profile Picture" width="200px" height="200px" loading="lazy"> 
-                </div> 
-                <div class="col-lg-8">
-                    <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Arindam Chakraborty</h1> 
-                    <p class="lead">M.Tech (CSE) graduate from IIT Bhilai with strong programming skills in C++, 
-                        Java, and Python, and a solid understanding of Data Structures & Algorithms, Operating Systems, and Computer Networks. 
-                        Hands-on experience in developing optimization algorithms, network simulators, and multi-threaded applications through 
-                        academic and research projects. Eager to contribute to Software Development Engineer roles by building efficient, 
-                        scalable, and reliable software solutions while continuously learning new technologies.
-                    </p> 
-                    <div class="d-grid gap-3 d-md-flex justify-content-md-start"> 
-                        <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 linkedin" role="button" onclick="window.open('https://www.linkedin.com/in/arindam1012/', '_blank')">
-                            <img src="./icons/linkedin.svg" height="30px">
-                        </button> 
-                        <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 leetcode" role="button" onclick="window.open('https://leetcode.com/u/charindam/','_blank')">
-                            <img src="./icons/leetcode.svg" height="30px">
-                        </button> 
-                        <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 github" role="button" onclick="window.open('https://github.com/ArindamChakraborty1012','_blank')">
-                            <img src="./icons/github.svg" height="30px">
-                        </button>
+    <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+        <section id="About">
+            <div class="container col-xxl-10 px-2 pt-5"> 
+                <div class="row flex-lg-row-reverse align-items-center justify-content-between g-5 py-5"> 
+                    <div class="col-12 col-sm-12 col-lg-4 d-flex justify-content-center"> 
+                        <img src="./images/arindam.jpeg" class="d-block mx-lg-auto img-fluid" alt="Profile Picture" width="200px" height="200px" loading="lazy"> 
+                    </div> 
+                    <div class="col-lg-8">
+                        <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">Arindam Chakraborty</h1> 
+                        <p class="lead">M.Tech (CSE) graduate from IIT Bhilai with strong programming skills in C++, 
+                            Java, and Python, and a solid understanding of Data Structures & Algorithms, Operating Systems, and Computer Networks. 
+                            Hands-on experience in developing optimization algorithms, network simulators, and multi-threaded applications through 
+                            academic and research projects. Eager to contribute to Software Development Engineer roles by building efficient, 
+                            scalable, and reliable software solutions while continuously learning new technologies.
+                        </p> 
+                        <div class="d-grid gap-3 d-md-flex justify-content-md-start"> 
+                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 linkedin" role="button" onclick="window.open('https://www.linkedin.com/in/arindam1012/', '_blank')">
+                                <img src="./icons/linkedin.svg" height="30px">
+                            </button> 
+                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 leetcode" role="button" onclick="window.open('https://leetcode.com/u/charindam/','_blank')">
+                                <img src="./icons/leetcode.svg" height="30px">
+                            </button> 
+                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 github" role="button" onclick="window.open('https://github.com/ArindamChakraborty1012','_blank')">
+                                <img src="./icons/github.svg" height="30px">
+                            </button>
+                        </div> 
                     </div> 
                 </div> 
-            </div> 
-        </div>
-    </section>
-    <div class="b-example-divider"></div>
-    <section id="TechnicalSkills">
-        <h1 class="mx-3 mt-5 pb-2 border-bottom border-dark border-2 fw-bold">Technical Skills</h1>
-        <div class="container px-4 py-3" id="icon-grid">
-            <h2 class="pb-2 border-bottom fst-italic">Programming Languages Known</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/c.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">C</h3> 
-                        <p>Experience: 8 Years</p> 
+            </div>
+        </section>
+        <div class="b-example-divider"></div>
+        <section id="TechnicalSkills">
+            <h1 class="mx-3 mt-5 pb-2 border-bottom border-dark border-2 fw-bold">Technical Skills</h1>
+            <div class="container px-4 py-3" id="icon-grid">
+                <h2 class="pb-2 border-bottom fst-italic">Programming Languages Known</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/c.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">C</h3> 
+                            <p>Experience: 8 Years</p> 
+                        </div> 
                     </div> 
-                </div> 
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/cplusplus.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">C++</h3> 
-                        <p>Experience: 7 Years</p> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/cplusplus.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">C++</h3> 
+                            <p>Experience: 7 Years</p> 
+                        </div> 
                     </div> 
-                </div> 
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/java-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Java</h3> 
-                        <p>Experience: 7 Years</p> 
-                    </div> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/java-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Java</h3> 
+                            <p>Experience: 7 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/python.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Python</h3> 
+                            <p>Experience: 7 Years</p> 
+                        </div> 
+                    </div>
                 </div>
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/python.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Python</h3> 
-                        <p>Experience: 7 Years</p> 
+                <h2 class="pb-2 border-bottom fst-italic">Front End Languages</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/html5.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">HTML</h3> 
+                            <p>Experience: 8 Years</p> 
+                        </div> 
                     </div> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/css.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">CSS</h3> 
+                            <p>Experience: 5 Years</p> 
+                        </div> 
+                    </div> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/javascript-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Java Script</h3> 
+                            <p>Experience: 1 Year</p> 
+                        </div> 
+                    </div>
+                </div>
+                <h2 class="pb-2 border-bottom fst-italic">Database Management System</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/sql-file-format-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">SQL</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/relation-diagram-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">RDBMS</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/postgresql-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Postgre SQL</h3> 
+                            <p>Experience: 1 Year</p> 
+                        </div> 
+                    </div>
+                </div>
+                <h2 class="pb-2 border-bottom fst-italic">Software Development</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/pivotaltracker-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Agile</h3> 
+                            <p>Experience: 1 Year</p> 
+                        </div> 
+                    </div>
+                </div>
+                <h2 class="pb-2 border-bottom fst-italic">Data Analysis & Visualization Tools</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/numpy-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Numpy</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/pandas-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Pandas</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/3840px-Matplotlib_icon.svg.png" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Matplotlib</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/seaborn-1.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Seaborn</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div>
+                </div>
+                <h2 class="pb-2 border-bottom fst-italic">Development Tools Known</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/gnubash.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Shell & Bash Scripting</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/github.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Git & GitHub</h3> 
+                            <p>Experience: 6 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/docker.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Docker</h3> 
+                            <p>Experience: 2 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/kubernetes.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Kubernetes</h3> 
+                            <p>Experience: 1 Year</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/automation-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Automation</h3> 
+                            <p>Experience: 2 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/network-search-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Networking</h3> 
+                            <p>Experience: 2 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/debugger.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">GNU debugger</h3> 
+                            <p>Experience: 2 Years</p> 
+                        </div> 
+                    </div>
+                </div>
+                <h2 class="pb-2 border-bottom fst-italic">Operating Systems Known</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/linux.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Linux</h3> 
+                            <p>Experience: 8 Years</p> 
+                        </div> 
+                    </div>
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/windows-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Windows</h3> 
+                            <p>Experience: 8 Years</p> 
+                        </div> 
+                    </div>
                 </div>
             </div>
-            <h2 class="pb-2 border-bottom fst-italic">Front End Languages</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/html5.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">HTML</h3> 
-                        <p>Experience: 8 Years</p> 
-                    </div> 
-                </div> 
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/css.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">CSS</h3> 
-                        <p>Experience: 5 Years</p> 
-                    </div> 
-                </div> 
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/javascript-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Java Script</h3> 
-                        <p>Experience: 1 Year</p> 
-                    </div> 
-                </div>
-            </div>
-            <h2 class="pb-2 border-bottom fst-italic">Database Management System</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/sql-file-format-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">SQL</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div> 
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/relation-diagram-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">RDBMS</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div> 
-                <div class="col d-flex align-items-start justify-content-center"> 
-                    <img src="icons/postgresql-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
-                    <div> 
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Postgre SQL</h3> 
-                        <p>Experience: 1 Year</p> 
-                    </div> 
-                </div>
-            </div>
-            <h2 class="pb-2 border-bottom fst-italic">Software Development</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/pivotaltracker-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Agile</h3> 
-                        <p>Experience: 1 Year</p> 
-                    </div> 
-                </div>
-            </div>
-            <h2 class="pb-2 border-bottom fst-italic">Data Analysis & Visualization Tools</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/numpy-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Numpy</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/pandas-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Pandas</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/3840px-Matplotlib_icon.svg.png" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Matplotlib</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/seaborn-1.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Seaborn</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div>
-            </div>
-            <h2 class="pb-2 border-bottom fst-italic">Development Tools Known</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/gnubash.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Shell & Bash Scripting</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/github.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Git & GitHub</h3> 
-                        <p>Experience: 6 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/docker.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Docker</h3> 
-                        <p>Experience: 2 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/kubernetes.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Kubernetes</h3> 
-                        <p>Experience: 1 Year</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/automation-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Automation</h3> 
-                        <p>Experience: 2 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/network-search-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Networking</h3> 
-                        <p>Experience: 2 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/debugger.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">GNU debugger</h3> 
-                        <p>Experience: 2 Years</p> 
-                    </div> 
-                </div>
-            </div>
-            <h2 class="pb-2 border-bottom fst-italic">Operating Systems Known</h2> 
-            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/linux.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Linux</h3> 
-                        <p>Experience: 8 Years</p> 
-                    </div> 
-                </div>
-                <div class="col d-flex align-items-start justify-content-center">
-                    <img src="icons/windows-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
-                    <div>
-                        <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Windows</h3> 
-                        <p>Experience: 8 Years</p> 
-                    </div> 
-                </div>
-            </div>
-        </div>
-    </section>
-    <div class="b-example-divider"></div>
-    <section id="Projects">
+        </section>
+        <div class="b-example-divider"></div>
+        <section id="Projects">
 
-    </section>
+        </section>
+    </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
