@@ -1,4 +1,5 @@
 body{
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background: linear-gradient(315deg in oklch, oklch(94.09% 0.0905 94.23) 0.0%, oklch(91.99% 0.1080 91.55) 20.0%, oklch(89.11% 0.1285 87.73) 40.0%, oklch(86.55% 0.1416 83.62) 60.0%, oklch(84.05% 0.1501 78.77) 80.0%, oklch(82.28% 0.1557 75.20) 100.0%);
 }
@@ -28,11 +29,15 @@ body{
 .linkedin{
     background-color: rgb(13, 110, 253);
     border-color: rgb(13, 110, 253);
+    --bs-btn-active-bg: rgb(13, 110, 253);
+    --bs-btn-active-border-color: rgb(13, 110, 253);
 }
 
 .leetcode{
     background-color: white;
     border-color: white;
+    --bs-btn-active-bg: rgb(230, 155, 4);
+    --bs-btn-active-border-color: rgb(230, 155, 4);
 }
 
 .leetcode:hover{
@@ -43,6 +48,8 @@ body{
 .github{
     background-color: rgb(207, 205, 205);
     border-color: rgb(207, 205, 205);
+    --bs-btn-active-bg: rgb(156, 155, 155);
+    --bs-btn-active-border-color: rgb(156, 155, 155);
 }
 
 .github:hover{
@@ -83,4 +90,26 @@ body{
 
 .custom-pills .nav-link.disabled {
     color: gray;
+}
+
+#footer-details {
+    width: 100%;
+    background-color: black;
+    color: white;
+    margin: 0;
+}
+
+#footer-details h5,
+#footer-details p {
+    color: white;
+}
+
+#footer-details .nav-link {
+    color: lightgray !important;
+}
+
+#copyright{
+    text-align: center; 
+    width: 100%;
+    font-style: italic;
 }

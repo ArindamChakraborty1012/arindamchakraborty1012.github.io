@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg fixed-top mx-2 my-1">
+    <nav class="navbar navbar-expand-lg fixed-top mx-2 my-1" id="my-nav-bar">
         <div class="container-fluid">
             <a class="navbar-brand" href="#">Professional Protfolio</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -23,20 +23,20 @@
                     <li class="nav-item">
                         <a class="nav-link" href="#TechnicalSkills">Technical Skills</a>
                     </li>
-                    <li class="nav-item">
+                    <!-- <li class="nav-item">
                         <a class="nav-link" href="#Projects">Projects</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link" href="#">Publications</a>
-                    </li>
+                    </li> -->
                     <li class="nav-item">
-                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                        <a class="nav-link" href="#footer-details">Contact</a>
                     </li>
                 </ul>
             </div>
         </div>
     </nav>
-    <div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+    <div data-bs-spy="scroll" data-bs-target="#my-nav-bar" data-bs-root-margin="0px 0px -10%" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
         <section id="About">
             <div class="container col-xxl-10 px-2 pt-5"> 
                 <div class="row flex-lg-row-reverse align-items-center justify-content-between g-5 py-5"> 
@@ -52,13 +52,13 @@
                             scalable, and reliable software solutions while continuously learning new technologies.
                         </p> 
                         <div class="d-grid gap-3 d-md-flex justify-content-md-start"> 
-                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 linkedin" role="button" onclick="window.open('https://www.linkedin.com/in/arindam1012/', '_blank')">
+                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 linkedin" onclick="openLink(this)">
                                 <img src="./icons/linkedin.svg" height="30px">
                             </button> 
-                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 leetcode" role="button" onclick="window.open('https://leetcode.com/u/charindam/','_blank')">
+                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 leetcode" onclick="openLink(this)">
                                 <img src="./icons/leetcode.svg" height="30px">
                             </button> 
-                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 github" role="button" onclick="window.open('https://github.com/ArindamChakraborty1012','_blank')">
+                            <button type="button" class="btn btn-primary btn-sm px-2 me-md-2 github" onclick="openLink(this)">
                                 <img src="./icons/github.svg" height="30px">
                             </button>
                         </div> 
@@ -101,7 +101,7 @@
                         </div> 
                     </div>
                 </div>
-                <h2 class="pb-2 border-bottom fst-italic">Front End Languages</h2> 
+                <h2 class="pb-2 border-bottom fst-italic">Front End Development</h2> 
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
                     <div class="col d-flex align-items-start justify-content-center">
                         <img src="icons/html5.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
@@ -121,6 +121,23 @@
                         <img src="icons/javascript-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em"> 
                         <div> 
                             <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">Java Script</h3> 
+                            <p>Experience: 2 Years</p> 
+                        </div> 
+                    </div>
+                </div>
+                <h2 class="pb-2 border-bottom fst-italic">BackEnd Development</h2> 
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4 py-3 justify-content-center"> 
+                    <div class="col d-flex align-items-start justify-content-center">
+                        <img src="icons/node-js-svgrepo-com.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div>
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">NodeJs</h3> 
+                            <p>Experience: 1 Year</p> 
+                        </div> 
+                    </div> 
+                    <div class="col d-flex align-items-start justify-content-center"> 
+                        <img src="icons/Express.svg" class="flex-shrink-0 me-3" width="32.75em" height="32.75em">
+                        <div> 
+                            <h3 class="fw-bold mb-0 fs-4 text-body-emphasis">ExpressJs</h3> 
                             <p>Experience: 1 Year</p> 
                         </div> 
                     </div>
@@ -262,11 +279,46 @@
             </div>
         </section>
         <div class="b-example-divider"></div>
-        <section id="Projects">
+        <!-- <section id="Projects">
 
+        </section> -->
+        <section id="footer-details"> 
+            <footer class="pt-4 pb-1 px-4"> 
+                <div class="row justify-content-center"> 
+                    <div class="col-md-4 mb-3"> 
+                        <form> 
+                            <h5>Contact Me over Email</h5> 
+                            <p>You will get reply within 7 working days.</p> 
+                            <div class="d-flex flex-column w-100 gap-2"> 
+                                <label for="newsletter1" class="visually-hidden">Email address</label> 
+                                <input id="senderEmail" type="email" class="form-control" placeholder="Type Your Email Address"> 
+                                <input id="subjectEmail" type="text" class="form-control" placeholder="Type the subject of the email">
+                                <textarea id="contentEmail" class="form-control" rows="6" placeholder="Type the content here..."></textarea>
+                                <button class="btn btn-primary" type="button">Send</button> 
+                            </div>
+                        </form> 
+                    </div> 
+                </div> 
+                <div class="d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top"> 
+                    <p id="copyright">© 2027 Arindam Chakraborty. All rights reserved.</p> 
+                    <!-- <ul class="list-unstyled d-flex"> 
+                        <li class="ms-3">
+                            <a class="link-body-emphasis" href="#" aria-label="Instagram">
+                                <svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg>
+                            </a>
+                        </li> 
+                        <li class="ms-3">
+                            <a class="link-body-emphasis" href="#" aria-label="Facebook">
+                                <svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#facebook"></use></svg>
+                            </a>
+                        </li> 
+                    </ul>  -->
+                </div> 
+            </footer> 
         </section>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 </html>
