@@ -280,15 +280,36 @@
             <footer class="pt-4 pb-1 px-4"> 
                 <div class="row justify-content-center"> 
                     <div class="col-md-4 mb-3"> 
-                        <form> 
-                            <h5>Contact Me over Email</h5> 
-                            <p>You will get reply within 7 working days.</p> 
-                            <div class="d-flex flex-column w-100 gap-2"> 
-                                <label for="newsletter1" class="visually-hidden">Email address</label> 
-                                <input id="senderEmail" type="email" class="form-control" placeholder="Type Your Email Address"> 
-                                <input id="subjectEmail" type="text" class="form-control" placeholder="Type the subject of the email">
-                                <textarea id="contentEmail" class="form-control" rows="6" placeholder="Type the content here..."></textarea>
-                                <button class="btn btn-primary" type="button">Send</button> 
+                        <form id="contact-form">
+                            <h5>Contact Me over Email</h5>
+                            <p>You will get a reply within 7 working days.</p>
+                            <div class="d-flex flex-column w-100 gap-2">
+                                <input
+                                    id="senderEmail"
+                                    name="user_email"
+                                    type="email"
+                                    class="form-control"
+                                    placeholder="Type Your Email Address"
+                                    required>
+                                <input
+                                    id="subjectEmail"
+                                    name="subject"
+                                    type="text"
+                                    class="form-control"
+                                    placeholder="Type the subject of the email"
+                                    required>
+                                <textarea
+                                    id="contentEmail"
+                                    name="message"
+                                    class="form-control"
+                                    rows="6"
+                                    placeholder="Type the content here..."
+                                    required></textarea>
+
+                                <button class="btn btn-primary" type="submit">
+                                    Send
+                                </button>
+
                             </div>
                         </form> 
                     </div> 
@@ -313,6 +334,7 @@
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

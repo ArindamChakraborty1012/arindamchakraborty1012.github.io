@@ -13,3 +13,27 @@ function openLink(button) {
         window.open(aboutSectionLinks[platform], "_blank");
     }
 }
+
+emailjs.init({
+    publicKey: "0BurMLExbawi-74fU"
+});
+const contactForm = document.getElementById("contact-form");
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    emailjs.sendForm(
+        "personal_portfolio",
+        "template_i4rwchw",
+        this
+    )
+    .then(() => {
+        alert("Email sent successfully!");
+        contactForm.reset();
+    })
+    .catch((error) => {
+        alert("Failed to send email. Please try again.");
+        console.error("EmailJS Error:", error);
+    });
+
+});
